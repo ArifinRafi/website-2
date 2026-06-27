@@ -5,11 +5,11 @@ import Logo from "./Logo";
 import MagneticButton from "./ui/MagneticButton";
 
 const LINKS = [
-  { label: "Robots", href: "#robots" },
-  { label: "Technology", href: "#technology" },
-  { label: "Applications", href: "#applications" },
-  { label: "Showcase", href: "#showcase" },
-  { label: "Contact", href: "#contact" },
+  { label: "Robots", href: "/#robots" },
+  { label: "Technology", href: "/#technology" },
+  { label: "Applications", href: "/#applications" },
+  { label: "Showcase", href: "/#showcase" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export default function Nav() {
@@ -32,7 +32,7 @@ export default function Nav() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 sm:px-8">
-        <a href="#top" aria-label="Anthrobotics home">
+        <a href="/" aria-label="Anthrobotics home">
           <Logo />
         </a>
 
@@ -50,7 +50,7 @@ export default function Nav() {
         </ul>
 
         <div className="hidden md:block">
-          <MagneticButton href="#contact" className="!px-5 !py-2.5">
+          <MagneticButton href="/#contact" className="!px-5 !py-2.5">
             Request a Demo
           </MagneticButton>
         </div>
@@ -101,7 +101,7 @@ export default function Nav() {
           ))}
           <li className="pt-2">
             <a
-              href="#contact"
+              href="/#contact"
               onClick={() => setOpen(false)}
               className="block rounded-xl bg-primary px-3 py-3 text-center text-sm font-medium text-white"
             >

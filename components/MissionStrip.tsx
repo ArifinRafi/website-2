@@ -16,7 +16,7 @@ export default function MissionStrip() {
         />
         <Reveal delay={0.15}>
           <div className="flex flex-wrap gap-3 lg:justify-end">
-            <MonoChip>2 PLATFORMS</MonoChip>
+            <MonoChip>3 PLATFORMS</MonoChip>
             <MonoChip>ROS-ENABLED</MonoChip>
             <MonoChip>EDU-READY</MonoChip>
           </div>

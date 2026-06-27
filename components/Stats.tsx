@@ -4,7 +4,7 @@ import CountUp from "./ui/CountUp";
 import Reveal from "./ui/Reveal";
 
 const STATS = [
-  { value: 2, suffix: "", label: "Robot platforms" },
+  { value: 3, suffix: "", label: "Robot platforms" },
   { value: 3, suffix: " DOF", label: "Per arm" },
   { value: 6, suffix: "", label: "DOF total (Pixi)" },
   { value: 100, suffix: "%", label: "Programmable" },
