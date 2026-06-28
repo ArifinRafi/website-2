@@ -78,7 +78,7 @@ export const ROBOTS: Robot[] = [
       { label: "Microcontroller", value: "ATmega2560 (Arduino Mega) @ 16 MHz" },
       { label: "MCU memory", value: "256 KB flash · 8 KB SRAM · 4 KB EEPROM" },
       { label: "Communication", value: "UART / Serial, I²C, SPI, USB, GPIO" },
-      { label: "Battery", value: "10,000 mAh LiPo" },
+      { label: "Battery", value: "10,000 mAh Lithium-ion" },
       { label: "Programmability", value: "Block-based, Python & C++ — fully programmable" },
       { label: "Built for", value: "Research & educational use" },
     ],
@@ -92,7 +92,7 @@ export const ROBOTS: Robot[] = [
     pitch:
       "A rugged, payload-carrying UGV built for SLAM, autonomous navigation and field robotics research.",
     specs: ["15 KG", "20 KG PAYLOAD", "JETSON ORIN", "RPLIDAR A1", "ROS"],
-    image: "/images/hulk.jpeg",
+    image: "/images/hulk-v1.jpeg",
     imageAlt: "AB-U1 “Hulk” unmanned ground vehicle",
     price: 20000,
     fullSpecs: [
