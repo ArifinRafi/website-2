@@ -1,12 +1,13 @@
 "use client";
 
 import Logo from "./Logo";
+import ContactInfo from "./ContactInfo";
 
 const LINKS = [
-  { label: "Robots", href: "#robots" },
-  { label: "Technology", href: "#technology" },
-  { label: "Applications", href: "#applications" },
-  { label: "Showcase", href: "#showcase" },
+  { label: "Robots", href: "/#robots" },
+  { label: "Technology", href: "/#technology" },
+  { label: "Applications", href: "/#applications" },
+  { label: "Showcase", href: "/#showcase" },
 ];
 
 export default function Footer() {
@@ -43,41 +44,20 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div>
-            <h3 className="font-mono text-xs uppercase tracking-widest text-white/40">
-              Get in touch
-            </h3>
-            <form
-              className="mt-4 flex flex-col gap-3 sm:flex-row"
-              onSubmit={(e) => e.preventDefault()}
+          <ContactInfo />
+        </div>
+
+        <div className="mt-10 flex gap-3">
+          {["X", "in", "YT"].map((s) => (
+            <a
+              key={s}
+              href="#"
+              aria-label={`Anthrobotics on ${s}`}
+              className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-white/5 font-mono text-xs text-white/70 transition-colors hover:border-white/50 hover:text-white"
             >
-              <input
-                type="email"
-                required
-                placeholder="you@university.edu"
-                aria-label="Email address"
-                className="w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:border-white/50 focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="shrink-0 rounded-xl bg-white px-5 py-3 text-sm font-medium text-ink transition-colors hover:bg-gray hover:text-ink"
-              >
-                Request a Demo
-              </button>
-            </form>
-            <div className="mt-6 flex gap-3">
-              {["X", "in", "YT"].map((s) => (
-                <a
-                  key={s}
-                  href="#"
-                  aria-label={`Anthrobotics on ${s}`}
-                  className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-white/5 font-mono text-xs text-white/70 transition-colors hover:border-white/50 hover:text-white"
-                >
-                  {s}
-                </a>
-              ))}
-            </div>
-          </div>
+              {s}
+            </a>
+          ))}
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 sm:flex-row">

@@ -55,15 +55,15 @@ export const ROBOTS: Robot[] = [
     slug: "pixi",
     code: "AB-H1",
     name: "AB-H1",
-    nickname: "Pixi v1.0",
+    nickname: "Max Version 1.0",
     category: "Wheeled humanoid",
     pitch:
       "A 3-foot wheeled humanoid with dual articulated arms — built for manipulation and HRI research.",
     specs: ["~915 MM", "2 ARMS × 3 DOF", "4-WHEEL BASE", "1080P CHEST CAM", "ROS"],
     image: "/images/pixi.jpeg",
-    imageAlt: "AB-H1 “Pixi v1.0” wheeled humanoid robot",
+    imageAlt: "AB-H1 “Max Version 1.0” wheeled humanoid robot",
     imageFit: "contain",
-    price: 13500,
+    price: 16750,
     fullSpecs: [
       { label: "Height", value: "~915 mm (3 ft)" },
       { label: "Arms", value: "Dual servo arms, 3 DOF each" },

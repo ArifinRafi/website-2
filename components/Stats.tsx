@@ -6,7 +6,7 @@ import Reveal from "./ui/Reveal";
 const STATS = [
   { value: 3, suffix: "", label: "Robot platforms" },
   { value: 3, suffix: " DOF", label: "Per arm" },
-  { value: 6, suffix: "", label: "DOF total (Pixi)" },
+  { value: 6, suffix: "", label: "DOF total (Max)" },
   { value: 100, suffix: "%", label: "Programmable" },
 ];
 

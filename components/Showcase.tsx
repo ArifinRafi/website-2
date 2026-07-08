@@ -27,7 +27,7 @@ export default function Showcase() {
               <p className="mt-5 max-w-lg text-lg leading-relaxed text-slate">
                 We&apos;re demonstrating remote operation, on-board vision and
                 programmable behaviour for regional universities and research
-                partners. Watch WALL E and Pixi run real tasks — then take the
+                partners. Watch WALL E and Max run real tasks — then take the
                 controls yourself.
               </p>
             </Reveal>
