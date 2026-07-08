@@ -52,7 +52,7 @@ export const ROBOTS: Robot[] = [
     ],
   },
   {
-    slug: "pixi",
+    slug: "max",
     code: "AB-H1",
     name: "AB-H1",
     nickname: "Max Version 1.0",
